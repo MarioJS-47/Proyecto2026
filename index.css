@@ -1,0 +1,31 @@
+body {
+    display: block;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(43, 41, 41);
+    color: white;
+}
+
+header {
+    display: flex;
+    background:linear-gradient(rgb(14, 72, 142),rgb(36, 106, 143));
+    border-radius: 0 0 5px 5px;
+}
+
+h1{
+    font-weight: bold;
+}
+
+.titulo {
+    margin: 20px;
+    p {
+        margin-top: 5px;
+        font-size: 12px;
+    }
+}
+
+.tabla {
+    display: flex;
+    margin-top: 50px;
+    justify-content: center;
+   
+}
